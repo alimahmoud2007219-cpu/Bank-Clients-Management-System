@@ -353,13 +353,13 @@ cout << endl << "Add New Client Information :- " ;
 AddClient () ;
 
 cout << endl << "\n Do You Want To Add New Clients : " ;
-cout << endl << "Enter ( Yes[y] / No[n] ) : " ;
+cout << endl << "Enter [ Yes(y) / No(n) ] : " ;
 cin  >> ReEnter ;
 cin.ignore ( 1 , '\n' ) ;
 
 } while ( ReEnter == 'y' || ReEnter == 'Y' ) ;
 
-cout << endl << "New Clients Data Be Added Sucessfully !! " ;
+cout << endl << "New Clients Data Be Added Successfully !! " ;
 
 }
 
@@ -375,6 +375,7 @@ if ( FindAccountNumber ( AccountNumber , vClients , Data ) )
 PrintClientData ( Data ) ;
 
 cout << endl << "Are you sure from delete data of this client ? " ;
+cout << endl << "Enter [ Yes(y) / No(n) ] : " ;
 cin  >> ReEnter ;
 cin.ignore ( 1 , '\n' ) ;
 
@@ -383,8 +384,6 @@ if ( ReEnter == 'y' || ReEnter == 'Y' )
 MarkClient ( AccountNumber , vClients ) ;
 
 SaveVectorInFile ( FileName , vClients ) ;
-
-// vClients = SaveFileInVector ( FileName ) ;
 
 cout << endl << "Client Data Deleted Sucessfully !!" ;
 
@@ -417,6 +416,7 @@ if ( FindAccountNumber ( AccountNumber , vClients , Data ) )
 PrintClientData ( Data ) ;
 
 cout << endl << "Are you sure from update data of this client ? " ;
+cout << endl << "Enter [ Yes(y) / No(n) ] : " ;
 cin  >> ReEnter ;
 cin.ignore ( 1 , '\n' ) ;
 
@@ -470,7 +470,7 @@ PrintClientData ( Data ) ;
 
 else 
 {
-cout << endl << "The Account Number That You Enterd ( " << AccountNumber << " ) is wrong !! " ;
+cout << endl << "The Account Number That You Entered ( " << AccountNumber << " ) is wrong !! " ;
 
 }
 
@@ -490,7 +490,7 @@ if ( C.AccountNumber == AccountNumber )
 {
 C.AccountBalance += Money ; 
 
-cout << endl << "Done Sucessfully , New Balance is : " << C.AccountBalance ; 
+cout << endl << "Done Successfully , New Balance is : " << C.AccountBalance ; 
 }
 
 }
@@ -542,7 +542,7 @@ if ( C.AccountNumber == AccountNumber )
 {
 C.AccountBalance -= Money ; 
 
-cout << endl << "Done Sucessfully , New Balance is : " << C.AccountBalance ; 
+cout << endl << "Done Successfully , New Balance is : " << C.AccountBalance ; 
 }
 
 }
@@ -681,10 +681,6 @@ Deposit2() ;
 GoBackToTransactionMenu () ;
 }
 
-void Exit () 
-{
-system ("cls") ;
-}
 
 void TransactionsScreen()
 {
@@ -877,10 +873,8 @@ case 6 :
     break ;
 
 case 7 :
-    Exit () ;
     break;
   
-
 default:
     break;
 
